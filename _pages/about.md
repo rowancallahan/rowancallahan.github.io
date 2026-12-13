@@ -10,10 +10,9 @@ redirect_from:
 
 ### Who I am 
 
-I recently defended my PhD in Biomedical Engineering doing work on cancer detection in the Ngo lab at CEDAR (part of Oregon Health & Science University).
+I recently defended my PhD in Biomedical Engineering.
 I am interested in using and developing computational tools that allow scientists to better understand their genomic data, and data in general.
 
-Currently looking for my next opportunity!
 
 ### Scientific questions I find interesting
 - Are tumors found with imaging different from those found with sequencing? Is one modality better for finding tumors that have a higher mortality?
